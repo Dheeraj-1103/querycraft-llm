@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "querycraft-llm"
+version = "0.1.0"
+description = "QLoRA fine-tuning and local Ollama benchmarking for Text-to-SQL generation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Kattinti Dheeraj", email = "kattintidheeraj@gmail.com" },
+]
+dependencies = [
+    "datasets>=2.18.0",
+    "huggingface-hub>=0.21.0",
+    "matplotlib>=3.7.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "rouge-score>=0.1.2",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.1.0",
+    "transformers>=4.45.0",
+    "peft>=0.10.0",
+    "trl>=0.8.0",
+    "accelerate>=0.27.0",
+    "bitsandbytes>=0.42.0",
+    "evaluate>=0.4.0",
+    "nltk>=3.8.1",
+    "wandb>=0.16.0",
+    "seaborn>=0.12.0",
+    "scikit-learn>=1.3.0",
+    "sentencepiece>=0.1.99",
+    "protobuf>=3.20.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+querycraft = "querycraft.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["querycraft*"]

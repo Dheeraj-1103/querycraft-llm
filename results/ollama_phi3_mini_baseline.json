@@ -1,0 +1,13 @@
+{
+  "label": "ollama-phi3:mini",
+  "model": "phi3:mini",
+  "n_samples": 50,
+  "elapsed_seconds": 198.08,
+  "avg_seconds_per_sample": 3.96,
+  "rouge_l_mean": 0.7885958974682649,
+  "rouge_l_std": 0.25153477604419777,
+  "exact_match": 0.0,
+  "clean_rouge_l_mean": 0.8169103496262444,
+  "clean_rouge_l_std": 0.2450035856534534,
+  "clean_exact_match": 0.02
+}
